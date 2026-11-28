@@ -1,6 +1,6 @@
 {
-  "version": "1.2.2",
-  "bundleUrl": "https://github.com/Galih-Arno/paparu-pos-ota/releases/download/v1.2.2/bundle-v1.2.2.zip",
-  "notes": "Pembaruan sistem PAPARU POS versi 1.2.2.",
-  "updatedAt": "2026-11-28T10:13:54.390Z"
+  "version": "1.2.3",
+  "bundleUrl": "https://cdn.jsdelivr.net/gh/Galih-Arno/paparu-pos-ota@main/bundle-v1.2.3.zip",
+  "notes": "Pembaruan sistem PAPARU POS versi 1.2.3.",
+  "updatedAt": "2026-11-28T10:20:43.602Z"
 }

@@ -1,7 +1,7 @@
 {
-  "version": "1.3.1",
-  "checksum": "2d9f14662f90f6708738d2403e5ae337039d2d1ff5e7aadb2ad516270f98d4b0",
-  "bundleUrl": "https://cdn.jsdelivr.net/gh/Galih-Arno/paparu-pos-ota@main/bundle-v1.3.1.zip",
+  "version": "1.3.2",
+  "checksum": "1ebfeb8c0ca2b6c5b21c670ffbca43257d6a44a33dfa48560284729d872b13cf",
+  "bundleUrl": "https://cdn.jsdelivr.net/gh/Galih-Arno/paparu-pos-ota@main/bundle-v1.3.2.zip",
   "notes": "Pembaruan cetak slip gaji thermal (58mm/80mm) untuk skenario sisa kasbon, pelunasan kasbon parsial, tombol hapus histori kasbon, info mode edit, serta tampilan Card Modal sentuh di tablet.",
-  "updatedAt": "2026-11-30T08:41:25.597Z"
+  "updatedAt": "2026-11-30T08:48:42.483Z"
 }

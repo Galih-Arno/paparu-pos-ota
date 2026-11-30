@@ -1,7 +1,7 @@
 {
-  "version": "1.3.2",
-  "checksum": "1ebfeb8c0ca2b6c5b21c670ffbca43257d6a44a33dfa48560284729d872b13cf",
-  "bundleUrl": "https://cdn.jsdelivr.net/gh/Galih-Arno/paparu-pos-ota@main/bundle-v1.3.2.zip",
-  "notes": "Pembaruan cetak slip gaji thermal (58mm/80mm) untuk skenario sisa kasbon, pelunasan kasbon parsial, tombol hapus histori kasbon, info mode edit, serta tampilan Card Modal sentuh di tablet.",
-  "updatedAt": "2026-11-30T08:48:42.483Z"
+  "version": "1.3.3",
+  "checksum": "570f71774a5af150fac97281fd6d549a96cd72e70dcf7cd05f75377792126a07",
+  "bundleUrl": "https://cdn.jsdelivr.net/gh/Galih-Arno/paparu-pos-ota@main/bundle-v1.3.3.zip",
+  "notes": "Penambahan fitur Backup JSON dan Restore JSON manual (wajib PIN Owner) di menu Pembukuan.",
+  "updatedAt": "2026-11-30T10:39:17.884Z"
 }

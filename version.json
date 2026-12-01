@@ -1,7 +1,7 @@
 {
-  "version": "1.3.5",
-  "checksum": "fedf242be5ffd19fb7220334357d6135d43a5969c351415cdc15fd7bde614b4a",
-  "bundleUrl": "https://cdn.jsdelivr.net/gh/Galih-Arno/paparu-pos-ota@main/bundle-v1.3.5.zip",
-  "notes": "Rilis v1.3.5: perbaikan filter tanggal periode gaji pada rekap kehadiran staf serta pemisahan rincian Upah Lembur dan Bonus.",
-  "updatedAt": "2026-12-01T10:24:57.730Z"
+  "version": "1.3.6",
+  "checksum": "6b7f761c14da1a65a9e429fad8dace8858a462361c0d1a89276d34b8e3e60912",
+  "bundleUrl": "https://cdn.jsdelivr.net/gh/Galih-Arno/paparu-pos-ota@main/bundle-v1.3.6.zip",
+  "notes": "Rilis v1.3.6: perbaikan fungsi Restore JSON agar seluruh data backup terbaca dan masuk sempurna di perangkat Android.",
+  "updatedAt": "2026-12-01T10:50:35.449Z"
 }

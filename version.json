@@ -1,7 +1,7 @@
 {
-  "version": "1.3.7",
-  "checksum": "3b93b2aef0d43eef56e7c2ef8934b076cca547f9fe95abf2df050e2f919f2f4d",
-  "bundleUrl": "https://cdn.jsdelivr.net/gh/Galih-Arno/paparu-pos-ota@main/bundle-v1.3.7.zip",
-  "notes": "Rilis v1.3.6: perbaikan fungsi Restore JSON agar seluruh data backup terbaca dan masuk sempurna di perangkat Android.",
-  "updatedAt": "2026-12-01T12:21:38.850Z"
+  "version": "1.3.8",
+  "checksum": "08bd34d8f74fd84374057cb7cf436c4a5943bfae5c149e3fd97cae9f5a9131ac",
+  "bundleUrl": "https://cdn.jsdelivr.net/gh/Galih-Arno/paparu-pos-ota@main/bundle-v1.3.8.zip",
+  "notes": "Rilis v1.3.8: pembaruan cetak 4 struk pada 2 printer Bluetooth (Kasir + Barista di Printer 1, serta Struk Waiters + Tiket Dapur di Printer 2).",
+  "updatedAt": "2026-12-02T07:27:44.011Z"
 }
